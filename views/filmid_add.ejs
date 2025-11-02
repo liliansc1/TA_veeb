@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <title>Lilian Schönberg, veebiprogrammeerimine</title>
+</head>
+<body>
+  <img src="images/vp_banner_2025_TA.jpg" alt="kursuse bänner">
+  <h1>Lilian Schönberg, veebiprogrammeerimine</h1>
+  <p>See leht on loodud veebiprogrammeerimise kursusel <a href="https://www.tlu.ee">Tallinna Ülikoolis</a> ning ei sisalda tõsiseltvõetavat sisu!</p>
+  <hr>
+  <ul>
+		<li><a href="/">Avalehele</a></li>
+		<li><a href="/Eestifilm">Eesti filmi avaleht</a></li>
+	</ul>
+	<h2>Eesti filmide lisamine</h2>
+	<form method="POST">
+		<label for="movieName">Filmi nimi</label>
+		<input id="movieNameInput" type="text" name="movieNameInput" placeholder="Filmi nimi" required>
+		<br>
+		<label for="movieDescriptionInput">Filmi kirjeldus</label>
+		<br>
+		<textarea id="movieDescriptionInput" name="movieDescriptionInput" rows="5" cols="100" placeholder="Filmi kirjeldus..."></textarea>
+		<br>
+		<input id="movieSubmit" name="movieSubmit" type="submit" value="Salvesta">
+	</form>
+	<p><%= notice %></p>
+</body>
+</html>

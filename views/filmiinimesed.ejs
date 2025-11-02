@@ -16,9 +16,15 @@
 	<hr>
 	<h2>Eesti filmiinimesed</h2>
 	<ol>
-	<% personList.forEach(function(listItem) {
-			<li><%= listItem.first_name %></li><li><%= listItem.last_name %></li>, syndinud <li><%= listItem.born %></li> } 
-	%>
+		<% personList.forEach(function(listItem) { %>
+		 <li>
+		  <%= listItem.first_name %> <%= listItem.last_name %>,
+		  sündinud <%= listItem.born %>
+		  <% if (listItem.deceased) { %>
+            , surnud <%= listItem.deceased %>
+		  <% } %>
+		 </li>
+	   <% }); %>
 	</ol> 
 </body>
 </html>

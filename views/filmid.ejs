@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <title>Lilian Schönberg, veebiprogrammeerimine</title>
+</head>
+<body>
+  <img src="images/vp_banner_2025_TA.jpg" alt="kursuse bänner">
+  <h1>Lilian Schönberg, veebiprogrammeerimine</h1>
+  <p>See leht on loodud veebiprogrammeerimise kursusel <a href="https://www.tlu.ee">Tallinna Ülikoolis</a> ning ei sisalda tõsiseltvõetavat sisu!</p>
+  <hr>
+  <ul>
+		<li><a href="/">Avalehele</a></li>
+		<li><a href="/eestifilm">Eesti filmi avaleht</a></li>
+		<li><a href="/eestifilm/filmid_add">Eesti filmide lisamine</a></li>
+	</ul>
+	<h2>Eesti filmid</h2>
+	<ul><% movieList.forEach(function(listItem) { %> 
+		<li><%= listItem.title %>, tuli välja aastal: <%= listItem.production_year %>, kestus minutites: <%= listItem.duration %></li>
+		<% }); %>
+	</ul>
+</body>
+</html>
