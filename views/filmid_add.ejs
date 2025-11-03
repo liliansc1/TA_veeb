@@ -15,7 +15,7 @@
 	</ul>
 	<h2>Eesti filmide lisamine</h2>
 	<form method="POST">
-		<label for="movieName">Filmi nimi</label>
+		<label for="movieNameInput">Filmi nimi</label>
 		<input id="movieNameInput" type="text" name="movieNameInput" placeholder="Filmi nimi" required>
 		<br>
 		<label for="movieDescriptionInput">Filmi kirjeldus</label>
@@ -24,6 +24,8 @@
 		<br>
 		<input id="movieSubmit" name="movieSubmit" type="submit" value="Salvesta">
 	</form>
-	<p><%= notice %></p>
+	<<% if(notice){ %>
+	 <p><%= notice %></p>
+	<% } %>
 </body>
 </html>

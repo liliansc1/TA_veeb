@@ -14,7 +14,7 @@ app.set("view engine", "ejs");
 //määran ühe päris kataloogi avalikult kättesaadavaks
 app.use (express.static("public"));
 //parsime paringu URL-i, lipp false, kui ainult tekst ja true kui muid andmeid ka
-app.use(bodyparser.urlencoded({extended: false}));
+app.use(bodyparser.urlencoded({extended: true}));
 
 //loon andmebaasi yhenduse
 const conn = mysql.createConnection({
@@ -143,4 +143,9 @@ app.use("/regvisit", regvisitRouter);
 //eestifilmi marsruudid
 const eestifilmRouter = require("./routes/eestifilmRoutes");
 app.use("/eestifilm", eestifilmRouter);
+
+//galeriifotode yleslaadimine
+const photoupRouter = require("./routes/photoupRoutes");
+app.use("/galleryphotoupload", photoupRouter);
+
 app.listen(5127);
